@@ -1,0 +1,133 @@
+<!DOCTYPE html> 
+
+<html> 
+
+<head> 
+
+<title>News Portal</title> 
+
+<meta name="viewport" content="width=device-width, initial-scale=1"> 
+
+ 
+
+<style> 
+
+body { 
+
+  font-family: Arial; 
+
+  font-size: 1rem; 
+
+} 
+
+ 
+
+header { 
+
+  background: navy; 
+
+  color: white; 
+
+  text-align: center; 
+
+  padding: 2vh; 
+
+} 
+
+ 
+
+.container { 
+
+  display: flex; 
+
+  gap: 2vw; 
+
+} 
+
+ 
+
+.news { 
+
+  background: lightblue; 
+
+  padding: 2vw; 
+
+  width: 50%; 
+
+} 
+
+ 
+
+ 
+
+@media (max-width: 600px) { 
+
+  .container { 
+
+    flex-direction: column; 
+
+  } 
+
+  .news { 
+
+    width: 90%; 
+
+  } 
+
+} 
+
+ 
+
+@media (min-width: 601px) and (max-width: 900px) { 
+
+  .news { 
+
+    width: 45%; 
+
+  } 
+
+} 
+
+</style> 
+
+</head> 
+
+ 
+
+<body> 
+
+ 
+
+<header><h1>Daily News</h1></header> 
+
+ 
+
+<div class="container"> 
+
+  <div class="news"> 
+
+    <h2>Sports</h2> 
+
+    <p>India wins the match!</p> 
+
+  </div> 
+
+ 
+
+  <div class="news"> 
+
+    <h2>Technology</h2> 
+
+    <p>New technology is growing.</p> 
+
+  </div> 
+
+</div> 
+
+ 
+
+</body> 
+
+</html> 
+
+ 
